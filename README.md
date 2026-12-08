@@ -10,6 +10,9 @@ This project focuses on analyzing India’s digital payment ecosystem using Phon
 An interactive dashboard has been developed using Tableau Desktop 2026 to visualize transaction trends, state-wise performance, registered users, and payment activity across India.
 
 The dashboard helps users explore digital payment patterns through interactive charts, maps, filters, and KPI indicators.
+## 📸 Dashboard Preview
+
+![PhonePe Pulse Dashboard](Dashboard_Overview.png)
 
 🎯 Project Objectives
 
